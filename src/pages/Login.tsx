@@ -24,9 +24,7 @@ export const Login = () => {
                         <CardTitle className="text-2xl font-bold tracking-tight">
                             Solicitud de Vacaciones Imperquimia
                         </CardTitle>
-                        <CardDescription className="mt-2">
-                            Ingresa con tu numero de empleado que contiene 8 digitos
-                        </CardDescription>
+
                     </div>
                 </CardHeader>
 
